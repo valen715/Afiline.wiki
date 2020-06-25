@@ -1,2 +1,0 @@
-# AFILINE
- Administración financiera online
