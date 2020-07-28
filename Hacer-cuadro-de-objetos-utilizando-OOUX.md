@@ -1,2 +1,2 @@
 # Cuadro de objetos
-![](https://user-images.githubusercontent.com/55636845/88357355-962edf80-cd30-11ea-97da-96efa0a58b75.png)
+https://user-images.githubusercontent.com/55636708/88701692-fc6c8700-d0cf-11ea-8626-6501d7f12b8a.png
