@@ -1,3 +1,3 @@
 # Historia de usuario y criterio de aceptación
-![](https://user-images.githubusercontent.com/55636845/88699943-93840f80-d0cd-11ea-9304-fdda84a62f33.png)
-![](https://user-images.githubusercontent.com/55636845/88962934-c31d4e00-d26c-11ea-8887-5f7e8faeab71.png)
+![](https://user-images.githubusercontent.com/55636845/88964015-560ab800-d26e-11ea-9fe5-164889b45fb9.png)
+![cs](https://user-images.githubusercontent.com/55636845/88964019-56a34e80-d26e-11ea-9e8d-bbead2a255a8.png)
