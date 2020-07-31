@@ -1,1 +1,1 @@
-Validación de usuarios 2
+![](https://user-images.githubusercontent.com/54716226/88995702-faade980-d2b0-11ea-8de3-ff45a16aa847.png)
