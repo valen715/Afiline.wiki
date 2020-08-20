@@ -1,2 +1,2 @@
 # Cuadro de objetos
-![](https://user-images.githubusercontent.com/55636708/88701692-fc6c8700-d0cf-11ea-8626-6501d7f12b8a.png)
+![ooux - Diagrama de afinidades](https://user-images.githubusercontent.com/55636708/90803955-25eb8d80-e2df-11ea-9ac2-9bf89f68d8e8.png)
