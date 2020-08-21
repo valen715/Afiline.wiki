@@ -1,1 +1,1 @@
-[Prototipo de alta fidelidad](https://marvelapp.com/prototype/ei8151h/screen/71457786)
+[Prototipo de alta fidelidad](https://marvelapp.com/prototype/ei8151h/screen/71456411)
