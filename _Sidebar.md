@@ -1,1 +1,0 @@
-# Diseño de modelo entidad-relación
