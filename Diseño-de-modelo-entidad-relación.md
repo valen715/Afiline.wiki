@@ -1,1 +1,1 @@
-https://github.com/valen715/equipo7_cm_ppi2020/issues/27#issuecomment-702452480
+![](https://user-images.githubusercontent.com/54716226/94874022-78f44c80-0416-11eb-9f52-8c6f5890ae89.png)
